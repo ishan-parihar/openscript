@@ -1,3 +1,8 @@
+---
+verified: "78dac43313536c65da80ac857d8359953cd7d834"
+covers: "crates/**,models/**"
+---
+
 # OpenScript Architecture — Canonical Reference
 
 > **This is the single source of truth for OpenScript's pipeline architecture.**
